@@ -6,11 +6,15 @@ jobs:
     hello-job:
         runs-on: ubuntu-latest
         steps:
+
+            - name: Checkout Stage
+              run: actions/checkout@v7
+
             - name: Echo text
               run: echo "Hello, world!"
 
             - name: List files
-              run: ls
+              run: ls -ltra
             
             - name: README.md file
               run: cat README.md

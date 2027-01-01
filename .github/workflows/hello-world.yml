@@ -9,3 +9,9 @@ jobs:
             - name: Echo text
               run: echo "Hello, world!"
 
+            - name: List files
+              run: ls
+            
+            - name: README.md file
+              run: cat README.md
+

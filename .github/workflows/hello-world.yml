@@ -8,7 +8,7 @@ jobs:
         steps:
 
             - name: Checkout Stage
-              run: actions/checkout@v7
+              uses: actions/checkout@v7
 
             - name: Echo text
               run: echo "Hello, world!"
